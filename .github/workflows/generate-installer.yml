@@ -8,7 +8,7 @@ on:
         description: "macOS Version"
         required: true
         options:
-          - Golden Gate v27.2.1
+          - 27 Golden Gate v27.2.1
           - Tahoe v26.7.3
           - Sequoia v15.8.3
           - Sonoma v14.8.9
